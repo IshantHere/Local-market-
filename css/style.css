@@ -109,7 +109,7 @@ button, input, select, textarea {
   padding-bottom: 48px;
 }
 
-/*  Top Announcement & Demo Switcher */
+/*  Top Announcement Bar */
 .top-announcement-bar {
   background-color: #234e38;
   color: #f1f7f3;
@@ -121,7 +121,7 @@ button, input, select, textarea {
 .top-bar-content {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
 }
@@ -138,38 +138,6 @@ button, input, select, textarea {
   background-color: #4ade80;
   border-radius: 50%;
   display: inline-block;
-}
-
-.demo-account-switcher {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.8rem;
-}
-
-.switcher-label {
-  opacity: 0.85;
-}
-
-.switcher-btn {
-  background: rgba(255, 255, 255, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  color: #fff;
-  padding: 2px 8px;
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  transition: all 0.15s;
-}
-
-.switcher-btn:hover {
-  background: rgba(255, 255, 255, 0.3);
-}
-
-.switcher-btn.active {
-  background: #ffffff;
-  color: var(--accent-primary);
-  font-weight: 600;
-  border-color: #ffffff;
 }
 
 /*  Header  */

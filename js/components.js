@@ -1,5 +1,5 @@
 /**
- * components.js - Shared Header, Navigation, Footer, and Demo Switcher.
+ * components.js - Shared Header, Navigation, and Footer.
  * Automatically injects the UI chrome on every page for consistent look and navigation.
  */
 
@@ -29,24 +29,12 @@ const Components = {
     const categories = Storage.getCategories();
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
 
-    // Top announcement & quick demo switcher bar
+    // Top announcement bar
     const topBarHtml = `
       <div class="top-announcement-bar">
         <div class="container top-bar-content">
           <div class="top-announcement-text">
             <span class="pulse-dot"></span> Supporting neighborhood small vendors &bull; Use code <strong>LOCAL10</strong> for 10% off
-          </div>
-          <div class="demo-account-switcher">
-            <span class="switcher-label">Switch Demo Role:</span>
-            <button class="switcher-btn ${user && user.role === 'customer' ? 'active' : ''}" onclick="Auth.quickSwitch('customer@demo.com')">
-              Customer (Ishant)
-            </button>
-            <button class="switcher-btn ${user && user.role === 'vendor' ? 'active' : ''}" onclick="Auth.quickSwitch('vendor@demo.com')">
-              Vendor (Rohit)
-            </button>
-            <button class="switcher-btn ${user && user.role === 'admin' ? 'active' : ''}" onclick="Auth.quickSwitch('admin@demo.com')">
-              Admin (Jaspreet)
-            </button>
           </div>
         </div>
       </div>
